@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Control de Suscripción</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="contenedor">
+    <h1>Acceso de Usuario</h1>
+
+    <label>
+      <input type="checkbox" id="estaPagado">
+      Usuario ha pagado
+    </label>
+
+    <label>Plan:</label>
+    <select id="plan">
+      <option value="basic">Básico</option>
+      <option value="premium">Premium</option>
+    </select>
+
+    <button onclick="verificarAcceso()">Verificar acceso</button>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="js/index.js"></script>
+</body>
+</html>
